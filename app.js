@@ -1,0 +1,1 @@
+const e=document.getElementById("signup-dialog");e.showModal(),e.close();const o=document.getElementById("schedule-dialog");o.showModal(),o.close();const l=document.getElementById("master-class-dialog");l.showModal(),l.close();const s=document.getElementById("request-dialog");s.showModal(),s.close();
